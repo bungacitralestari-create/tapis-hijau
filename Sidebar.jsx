@@ -57,11 +57,11 @@ export const Sidebar = ({ activeTab, setActiveTab, currentUser, onLogout }) => {
   const navItems = getNavItems();
 
   return (
-    <aside className="w-72 bg-white/95 backdrop-blur-xl border-r border-slate-100/90 flex flex-col h-screen fixed left-0 top-0 z-30 shadow-[8px_0_30px_rgba(19,27,46,0.05)]">
+    <aside className="w-72 bg-white border-r border-slate-100 flex flex-col h-screen fixed left-0 top-0 z-30 shadow-soft">
       {/* Brand Header */}
-      <div className="p-5 pb-4 bg-gradient-to-br from-white to-primary/5">
+      <div className="p-5 pb-3">
         <div className="flex items-center gap-3">
-          <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-primary to-primary-container flex items-center justify-center text-white shadow-soft-md relative overflow-hidden ring-4 ring-primary/5">
+          <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-sm relative overflow-hidden">
             <TapisMotif className="w-8 h-8 text-tertiary-light opacity-50" />
             <span className="font-bold text-sm tracking-wider z-10">TH</span>
           </div>
@@ -92,7 +92,7 @@ export const Sidebar = ({ activeTab, setActiveTab, currentUser, onLogout }) => {
               onClick={() => setActiveTab(item.id)}
               className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all duration-150 ${
                 isActive
-                  ? 'bg-gradient-to-r from-primary to-primary-container text-white shadow-soft-md'
+                  ? 'bg-primary text-white shadow-sm'
                   : 'text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface'
               }`}
             >
@@ -104,7 +104,7 @@ export const Sidebar = ({ activeTab, setActiveTab, currentUser, onLogout }) => {
       </nav>
 
       {/* System Status & Operator Widget */}
-      <div className="p-4 border-t border-slate-100 bg-gradient-to-t from-slate-50 to-white">
+      <div className="p-4 border-t border-slate-100 bg-surface-container-low/60">
         <div className="flex items-center gap-2 mb-3">
           <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
           <span className="text-[11px] font-semibold text-on-surface-muted">Sistem Operasional Aktif</span>

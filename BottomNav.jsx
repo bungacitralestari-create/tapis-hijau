@@ -3,7 +3,7 @@ import { Home, MapPin, PlusCircle, Recycle, BookOpen } from 'lucide-react';
 
 export const BottomNav = ({ activeTab, setActiveTab, onOpenLaporModal }) => {
   return (
-    <div className="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 px-4 py-2 z-40 flex items-center justify-around shadow-soft-md">
+    <div className="lg:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 px-2 sm:px-4 py-2 z-40 flex items-center justify-around shadow-soft-md safe-bottom">
       <button
         onClick={() => setActiveTab('warga-home')}
         className={`flex flex-col items-center gap-1 ${activeTab === 'warga-home' ? 'text-primary' : 'text-slate-500'}`}

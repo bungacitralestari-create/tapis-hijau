@@ -15,15 +15,15 @@ export const TopHeader = ({
   const unreadCount = notifications.filter(n => !n.dibaca).length;
 
   return (
-    <header className="h-[72px] bg-white/85 backdrop-blur-xl border-b border-white/80 shadow-[0_4px_24px_rgba(19,27,46,0.04)] fixed top-0 right-0 left-0 lg:left-72 z-20 px-3 sm:px-5 lg:px-8 flex items-center justify-between">
-      {/* Search Input */}
-      <div className="flex items-center gap-3 w-40 sm:w-64 lg:w-[28rem]">
+    <header className="h-16 bg-white/90 backdrop-blur border-b border-slate-100 fixed top-0 right-0 left-0 lg:left-72 z-20 px-4 lg:px-8 flex items-center justify-between">
+      {/* Search Input — disederhanakan di HP agar header tidak sempit */}
+      <div className="hidden sm:flex items-center gap-3 w-56 lg:w-96">
         <div className="relative w-full">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
           <input
             type="text"
-            placeholder="Cari laporan, lokasi, atau kecamatan..."
-            className="w-full bg-slate-50/90 border border-slate-200/70 pl-9 pr-4 py-2.5 rounded-2xl text-xs text-on-surface placeholder-slate-400 focus:outline-none focus:bg-white focus:ring-2 focus:ring-primary/20 focus:border-primary/30 transition-all"
+            placeholder="Cari tiket (TH-...), jalan, atau kecamatan..."
+            className="w-full bg-surface-container-low pl-9 pr-4 py-2 rounded-xl text-xs text-on-surface placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
           />
         </div>
       </div>
@@ -37,10 +37,10 @@ export const TopHeader = ({
               setShowRoleMenu(!showRoleMenu);
               setShowNotifMenu(false);
             }}
-            className="flex items-center gap-2 bg-white hover:bg-primary/5 border border-slate-200/80 px-3 py-2 rounded-2xl text-xs font-semibold text-on-surface shadow-sm transition-all"
+            className="flex items-center gap-2 bg-surface-container-low hover:bg-surface-container border border-slate-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold text-on-surface transition-colors"
           >
             <Shield className="w-3.5 h-3.5 text-primary" />
-            <span className="hidden sm:inline">Role:</span>
+            <span className="hidden md:inline">Akses:</span>
             <span className="text-primary font-bold">{currentUser?.role_name}</span>
             <ChevronDown className="w-3.5 h-3.5 text-slate-400" />
           </button>
@@ -89,7 +89,7 @@ export const TopHeader = ({
               setShowNotifMenu(!showNotifMenu);
               setShowRoleMenu(false);
             }}
-            className="w-10 h-10 rounded-2xl bg-white hover:bg-primary/5 border border-slate-200/80 flex items-center justify-center text-on-surface-variant relative shadow-sm transition-all"
+            className="w-9 h-9 rounded-xl bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant relative transition-colors"
           >
             <Bell className="w-4 h-4" />
             {unreadCount > 0 && (

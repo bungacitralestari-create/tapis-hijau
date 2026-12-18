@@ -70,7 +70,20 @@ export const PortalWarga = ({
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-5 sm:space-y-6">
+      {/* Identitas layanan */}
+      <div className="bg-white rounded-2xl border border-slate-200/80 px-4 py-3.5 sm:px-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 shadow-soft">
+        <div>
+          <p className="text-[10px] font-bold uppercase tracking-wider text-primary">Portal Warga · Kota Bandar Lampung</p>
+          <h2 className="text-sm sm:text-base font-extrabold text-on-surface mt-0.5">Layanan pelaporan sampah dan lingkungan</h2>
+          <p className="text-[11px] text-slate-500 mt-0.5">Digunakan warga untuk melaporkan masalah lingkungan dan memantau tindak lanjut oleh DLH Kota Bandar Lampung.</p>
+        </div>
+        <div className="flex items-center gap-2 shrink-0">
+          <span className="px-2.5 py-1.5 rounded-lg bg-primary/10 text-primary text-[10px] font-bold">Indonesia</span>
+          <span className="px-2.5 py-1.5 rounded-lg bg-amber-50 text-amber-800 text-[10px] font-bold">20 Kecamatan</span>
+        </div>
+      </div>
+
       {/* Welcome Citizen Banner with Tapis Accents */}
       <div className="bg-primary rounded-3xl p-6 text-white relative overflow-hidden shadow-soft-md">
         <div className="absolute right-0 top-0 bottom-0 w-1/3 flex items-center justify-end pr-6 pointer-events-none opacity-20">
@@ -107,6 +120,12 @@ export const PortalWarga = ({
             </button>
           </div>
         </div>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div className="bg-white rounded-2xl border border-slate-200/80 p-4 shadow-soft"><p className="text-[10px] uppercase tracking-wider font-bold text-primary">1 · Warga</p><p className="text-xs font-bold mt-1">Laporkan</p><p className="text-[11px] text-slate-500 mt-1 leading-relaxed">Kirim foto, kategori, lokasi, dan deskripsi masalah dari HP.</p></div>
+        <div className="bg-white rounded-2xl border border-slate-200/80 p-4 shadow-soft"><p className="text-[10px] uppercase tracking-wider font-bold text-primary">2 · DLH Kota</p><p className="text-xs font-bold mt-1">Verifikasi & tugaskan</p><p className="text-[11px] text-slate-500 mt-1 leading-relaxed">Admin memeriksa laporan lalu meneruskan tugas kepada petugas lapangan.</p></div>
+        <div className="bg-white rounded-2xl border border-slate-200/80 p-4 shadow-soft"><p className="text-[10px] uppercase tracking-wider font-bold text-primary">3 · Petugas</p><p className="text-xs font-bold mt-1">Tangani & perbarui</p><p className="text-[11px] text-slate-500 mt-1 leading-relaxed">Petugas menangani lokasi dan memperbarui status sampai selesai.</p></div>
       </div>
 
       {/* Grid: Laporan Saya (7 cols) & Info Tabungan/Edukasi (5 cols) */}

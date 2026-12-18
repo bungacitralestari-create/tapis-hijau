@@ -24,10 +24,11 @@ import { XCircle, CheckCircle2 } from 'lucide-react';
 export default function App() {
   // Start with Admin Siti Rahma for immediate operational overview, or switch freely
   const [currentUser, setCurrentUser] = useState(initialUsers[0]);
-  const [isLoggedIn, setIsLoggedIn] = useState(true);
+  // Pengunjung masuk melalui halaman akses terlebih dahulu agar tujuan dan pengguna sistem jelas.
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
 
   // Navigation tab
-  const [activeTab, setActiveTab] = useState('warga-home');
+  const [activeTab, setActiveTab] = useState('admin-dashboard');
 
   // Core Data
   const [reports, setReports] = useState(initialReports);
@@ -155,7 +156,7 @@ export default function App() {
       />
 
       {/* Main Content Area */}
-      <main className="lg:pl-72 pt-[88px] min-h-screen p-3 sm:p-5 lg:p-8 pb-24 lg:pb-8">
+      <main className="lg:pl-72 pt-16 min-h-screen p-4 lg:p-8 pb-24 lg:pb-8">
         <div className="max-w-7xl mx-auto">
           {activeTab === 'admin-dashboard' && (
             <DashboardAdmin
